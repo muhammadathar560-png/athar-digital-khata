@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اطہر ڈیجیٹل کھاتا</title>
+  <meta name="theme-color" content="#0f5132">
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 40px;">
+  <h1>اطہر ڈیجیٹل کھاتا</h1>
+  <p>ATHAR DIGITAL KHATA</p>
+  <p id="khataText">کھاتہ نمبر: 01 | بیلنس: 0 روپے</p>
+  <button onclick="copyKhata()" style="padding: 12px 24px; font-size: 16px; cursor: pointer;">کاپی کریں</button>
+  <p id="status" style="color: green; margin-top: 12px;"></p>
+
+  <script>
+    function copyKhata() {
+      const text = document.getElementById("khataText").innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        document.getElementById("status").innerText = "کاپی ہو گیا!";
+      });
+    }
+  </script>
+</body>
+</html>
